@@ -29,3 +29,12 @@ This data science project transforms a standard delivery log into an intelligent
 * **Step 5: Value-at-Risk Layer Calculation:** Deploys the winning model onto active, in-transit shipments (`X_test`) to generate fresh, continuous delay probabilities ($0\%$ to $100\%$) and runs them through the financial risk equation:
 $$\text{Value-at-Risk (VAR)} = \text{Late Probability} \times \text{Order Item Total} \times 0.10 \text{ Penalty Rate}$$
 * **Step 6: Control Queue Deployment:** Generates a styled, orange-to-red gradient control queue sorting all live shipments strictly by financial risk exposure, seamlessly guiding warehouse managers to intercept high-value vulnerabilities first.
+
+
+### 📊 Dataset Access & Setup
+Due to GitHub's file size restrictions for large datasets, the raw source file must be downloaded externally before running the notebook.
+
+* **Dataset Link:** [Download the Dataset on Kaggle](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)
+* **Setup Instructions:** 1. Download the `DataCoSupplyChainDataset.csv` file from the Kaggle link above.
+  2. Create a folder named `data/` in the root directory of this project on your machine.
+  3. Place the downloaded CSV file inside your new `data/` folder before launching the Jupyter Notebook.
